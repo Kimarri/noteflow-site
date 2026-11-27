@@ -334,3 +334,36 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .not-found h1 { color: var(--heading); font-size: 2.2rem; margin-bottom: 12px; }
 .not-found p { color: var(--text); margin-bottom: 28px; max-width: 460px; }
 .not-found .actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+/* ===== Waitlist form ===== */
+.waitlist-form { max-width: 640px; margin: 32px auto 0; text-align: left; }
+.wl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.wl-field { display: flex; flex-direction: column; gap: 6px; font-size: 0.88rem; color: var(--heading); font-weight: 500; }
+.wl-field em { color: var(--primary-light); font-style: normal; }
+.wl-field input, .wl-field select {
+  font: inherit; font-weight: 400; font-size: 0.95rem; color: var(--heading);
+  background: var(--card); border: 1px solid var(--card-border); border-radius: 8px; padding: 12px 14px; width: 100%;
+}
+.wl-field input::placeholder { color: #64748b; }
+.wl-field input:focus, .wl-field select:focus { outline: 2px solid var(--primary-light); outline-offset: 1px; border-color: transparent; }
+.waitlist-form .btn { display: flex; width: 100%; justify-content: center; margin-top: 8px; }
+.waitlist-form .btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+.wl-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.wl-status { min-height: 1.5em; margin-top: 14px; text-align: center; font-size: 0.95rem; color: var(--text); }
+.wl-status.success { color: var(--green); }
+.wl-status.error { color: #fca5a5; }
+.wl-status a, .waitlist-form .cta-note a { color: var(--primary-light); }
+.waitlist-form .cta-note { text-align: center; }
+@media (max-width: 600px) { .wl-row { grid-template-columns: 1fr; } }
+
+/* ===== Product screenshots ===== */
+.screens { padding: 100px 0; }
+.screens-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.screen { margin: 0; }
+.screen img {
+  display: block; width: 100%; height: auto; border-radius: 12px;
+  border: 1px solid var(--card-border); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.screen figcaption { margin-top: 14px; font-size: 0.92rem; color: var(--text); line-height: 1.5; }
+.screen figcaption strong { color: var(--heading); font-weight: 600; }
+@media (max-width: 900px) { .screens-grid { grid-template-columns: 1fr; } .screens { padding: 72px 0; } }

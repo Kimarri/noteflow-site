@@ -147,11 +147,11 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="https://getnoteflowapp.com" class="nav-mobile-only">Sign In</a>
-      <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist" class="btn btn-primary nav-mobile-only">Join the Waitlist</a>
+      <a href="#waitlist" class="btn btn-primary nav-mobile-only">Join the Waitlist</a>
     </div>
     <div class="nav-actions">
       <a href="https://getnoteflowapp.com" class="btn btn-ghost">Sign In</a>
-      <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist" class="btn btn-primary">Join the Waitlist</a>
+      <a href="#waitlist" class="btn btn-primary">Join the Waitlist</a>
       <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -166,7 +166,7 @@
       <h1>Financial Statements<br><span class="gradient-text">in Minutes, Not Hours</span></h1>
       <p class="hero-sub">Upload a trial balance. NoteFlow auto-generates your income statement, balance sheet, cash flows, equity statement, notes disclosures, and full audit package &mdash; ready to review and export.</p>
       <div class="hero-ctas">
-        <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist" class="btn btn-primary btn-lg">Join the Waitlist</a>
+        <a href="#waitlist" class="btn btn-primary btn-lg">Join the Waitlist</a>
         <a href="#how-it-works" class="btn btn-outline btn-lg">See How It Works</a>
       </div>
       <p class="hero-note">Opening soon &middot; Waitlist members get a 14-day free trial</p>
@@ -362,6 +362,28 @@
   </div>
 </section>
 
+<!-- ===== PRODUCT SCREENSHOTS ===== -->
+<section class="screens" id="screens">
+  <div class="container">
+    <div class="section-header">
+      <h2>See It in Action</h2>
+      <p>Real screens from NoteFlow, using a sample company. Comparative years, totals, and export options are generated straight from the trial balance.</p>
+    </div>
+    <div class="screens-grid">
+      <figure class="screen">
+        <img src="img/app-income.jpg" width="2880" height="1640" loading="lazy" decoding="async"
+             alt="NoteFlow income statement for ABC Corporation comparing 2025 and 2024, with revenue, returns and allowances, cost of goods sold, gross profit, and operating expenses, plus buttons to export to PDF, Excel, Word, or a full package">
+        <figcaption><strong>Income statement</strong> with prior-year comparison and one-click PDF, Excel, and Word export.</figcaption>
+      </figure>
+      <figure class="screen">
+        <img src="img/app-balance.jpg" width="2880" height="1640" loading="lazy" decoding="async"
+             alt="NoteFlow balance sheet for ABC Corporation at December 31, 2025 and 2024, showing current and non-current assets, total assets, and current liabilities">
+        <figcaption><strong>Balance sheet</strong> classified automatically into current and non-current sections.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ===== PRICING ===== -->
 <section class="pricing" id="pricing">
   <div class="container">
@@ -386,7 +408,7 @@
           <li>AI-powered rewrites</li>
           <li>Email support</li>
         </ul>
-        <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist%20%E2%80%94%20Individual%20plan" class="btn btn-outline btn-block">Join the Waitlist</a>
+        <a href="#waitlist" data-plan="individual" class="btn btn-outline btn-block">Join the Waitlist</a>
       </div>
       <div class="price-card featured">
         <div class="price-badge">Best Value</div>
@@ -402,7 +424,7 @@
           <li>Consolidation support</li>
           <li>Priority support</li>
         </ul>
-        <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist%20%E2%80%94%20Firm%20plan" class="btn btn-primary btn-block">Join the Waitlist</a>
+        <a href="#waitlist" data-plan="firm" class="btn btn-primary btn-block">Join the Waitlist</a>
       </div>
       <div class="price-card">
         <div class="price-name">Firm+</div>
@@ -415,7 +437,7 @@
           <li>Custom data retention policies</li>
           <li>SLA guarantee</li>
         </ul>
-        <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist%20%E2%80%94%20Firm%2B%20plan" class="btn btn-outline btn-block">Join the Waitlist</a>
+        <a href="#waitlist" data-plan="firmplus" class="btn btn-outline btn-block">Join the Waitlist</a>
       </div>
     </div>
     <p class="pricing-note">Need 25+ seats? <a href="mailto:getnoteflowapp@gmail.com">Contact us</a> for custom enterprise pricing.</p>
@@ -466,12 +488,43 @@
 </section>
 
 <!-- ===== CTA ===== -->
-<section class="cta-section">
+<section class="cta-section" id="waitlist">
   <div class="container">
     <h2>Ready to streamline your financial statement preparation?</h2>
-    <p>Spend your time reviewing statements, not formatting them.</p>
-    <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist" class="btn btn-primary btn-lg">Join the Waitlist</a>
-    <p class="cta-note">Opening soon &middot; Waitlist members get a 14-day free trial</p>
+    <p>NoteFlow is opening soon. Join the waitlist and we&rsquo;ll email you when your 14-day free trial is ready.</p>
+
+    <form class="waitlist-form" id="waitlist-form" novalidate>
+      <div class="wl-row">
+        <label class="wl-field">
+          <span>Work email <em aria-hidden="true">*</em></span>
+          <input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@yourfirm.com">
+        </label>
+        <label class="wl-field">
+          <span>Name</span>
+          <input type="text" name="name" autocomplete="name" maxlength="100" placeholder="Jane Smith">
+        </label>
+      </div>
+      <div class="wl-row">
+        <label class="wl-field">
+          <span>Firm</span>
+          <input type="text" name="firm" autocomplete="organization" maxlength="150" placeholder="Smith &amp; Co. CPAs">
+        </label>
+        <label class="wl-field">
+          <span>Plan you&rsquo;re interested in</span>
+          <select name="plan">
+            <option value="unsure">Not sure yet</option>
+            <option value="individual">Individual &mdash; $99/mo</option>
+            <option value="firm">Firm &mdash; $499/mo</option>
+            <option value="firmplus">Firm+ &mdash; $750/mo</option>
+          </select>
+        </label>
+      </div>
+      <!-- Honeypot: hidden from people, filled in by bots -->
+      <label class="wl-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="btn btn-primary btn-lg">Join the Waitlist</button>
+      <p class="wl-status" id="waitlist-status" role="status" aria-live="polite"></p>
+      <p class="cta-note">No spam. We&rsquo;ll only email you about NoteFlow&rsquo;s launch. Prefer email? <a href="mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist">getnoteflowapp@gmail.com</a></p>
+    </form>
   </div>
 </section>
 
@@ -540,6 +593,97 @@ navLinks.addEventListener('click', function(e) {
 window.addEventListener('scroll', function() {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
 }, { passive: true });
+
+// ===== Waitlist =====
+// Pricing buttons pre-select their plan in the form.
+document.querySelectorAll('a[data-plan]').forEach(function(a) {
+  a.addEventListener('click', function() {
+    var sel = document.querySelector('#waitlist-form select[name="plan"]');
+    if (sel) sel.value = a.getAttribute('data-plan');
+  });
+});
+
+(function() {
+  // Public Firebase web config (the same values ship in the app's bundle).
+  // Access is controlled by the /waitlist rule in the app's firestore.rules:
+  // create-only, validated fields, no public reads.
+  var PROJECT = 'noteflow-app1';
+  var API_KEY = 'AIzaSyAG5yJDO4ojgqGNLBZSks4xzlUH21Ai-Fk';
+  var form = document.getElementById('waitlist-form');
+  var status = document.getElementById('waitlist-status');
+  if (!form) return;
+  var btn = form.querySelector('button[type="submit"]');
+  var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+  function show(msg, kind) {
+    status.textContent = '';
+    status.className = 'wl-status ' + (kind || '');
+    if (typeof msg === 'string') status.textContent = msg; else status.appendChild(msg);
+  }
+
+  async function sha256Hex(text) {
+    var buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(function(b) { return b.toString(16).padStart(2, '0'); }).join('');
+  }
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    var f = form.elements;
+    var email = f.email.value.trim().toLowerCase();
+    var name = f.name.value.trim();
+    var firm = f.firm.value.trim();
+    var plan = f.plan.value;
+
+    if (!EMAIL_RE.test(email) || email.length > 254) {
+      show('Please enter a valid email address.', 'error');
+      f.email.focus();
+      return;
+    }
+    // Bots fill the hidden field; quietly pretend it worked.
+    if (f.website.value) { form.reset(); show('Thanks! You’re on the list.', 'success'); return; }
+
+    btn.disabled = true;
+    show('Adding you to the list…');
+
+    var fields = {
+      email: { stringValue: email },
+      plan: { stringValue: plan },
+      source: { stringValue: 'website' }
+    };
+    if (name) fields.name = { stringValue: name.slice(0, 100) };
+    if (firm) fields.firm = { stringValue: firm.slice(0, 150) };
+
+    try {
+      var id = await sha256Hex(email);
+      var base = 'projects/' + PROJECT + '/databases/(default)/documents';
+      var res = await fetch('https://firestore.googleapis.com/v1/' + base + ':commit?key=' + API_KEY, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ writes: [{
+          update: { name: base + '/waitlist/' + id, fields: fields },
+          updateTransforms: [{ fieldPath: 'createdAt', setToServerValue: 'REQUEST_TIME' }],
+          currentDocument: { exists: false }
+        }] })
+      });
+      // A repeat sign-up fails the "must not exist" check; that's still a success for the visitor.
+      var body = res.ok ? null : await res.json().catch(function() { return null; });
+      var already = body && body.error && /ALREADY_EXISTS|FAILED_PRECONDITION/.test(body.error.status || '');
+      if (!res.ok && !already) throw new Error((body && body.error && body.error.status) || res.status);
+      form.reset();
+      show(already ? 'You’re already on the list. We’ll be in touch!' : 'Thanks! You’re on the list. We’ll email you when NoteFlow opens.', 'success');
+    } catch (err) {
+      var span = document.createElement('span');
+      span.append('Something went wrong. Please try again, or email ');
+      var a = document.createElement('a');
+      a.href = 'mailto:getnoteflowapp@gmail.com?subject=NoteFlow%20waitlist';
+      a.textContent = 'getnoteflowapp@gmail.com';
+      span.append(a, '.');
+      show(span, 'error');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
 </script>
 
 </body>
