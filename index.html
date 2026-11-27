@@ -5,13 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NoteFlow — Professional Financial Statements, Simplified</title>
   <meta name="description" content="NoteFlow automates financial statement preparation for CPAs and accounting firms. Generate income statements, balance sheets, cash flows, notes disclosures, and full audit packages in minutes.">
-  <meta name="keywords" content="financial statements, CPA software, accounting software, trial balance, notes disclosures, audit package, SaaS">
 
   <!-- Open Graph -->
+  <meta property="og:site_name" content="NoteFlow">
   <meta property="og:title" content="NoteFlow — Professional Financial Statements, Simplified">
   <meta property="og:description" content="Auto-generate financial statements, notes disclosures, and full audit packages from your trial balance. Built for CPAs.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.getnoteflowapp.com">
+  <meta property="og:url" content="https://www.getnoteflowapp.com/">
+  <meta property="og:image" content="https://www.getnoteflowapp.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NoteFlow: financial statements in minutes, not hours, with a sample income statement">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NoteFlow — Professional Financial Statements, Simplified">
+  <meta name="twitter:description" content="Auto-generate financial statements, notes disclosures, and full audit packages from your trial balance. Built for CPAs.">
+  <meta name="twitter:image" content="https://www.getnoteflowapp.com/og-image.png">
+  <meta name="theme-color" content="#0b1120">
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://www.getnoteflowapp.com/">
@@ -19,7 +30,100 @@
   <!-- Favicon (inline SVG as data URI) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563eb'><rect width='24' height='24' rx='4'/><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z' fill='none' stroke='white' stroke-width='2'/><polyline points='14 2 14 8 20 8' fill='none' stroke='white' stroke-width='2'/></svg>">
 
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <link rel="stylesheet" href="style.css">
+
+  <!-- Structured data. Keep the FAQPage block in sync with the FAQ section below. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NoteFlow",
+    "url": "https://www.getnoteflowapp.com/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Financial statement preparation software for CPAs and accounting firms. Upload a trial balance to generate statements, notes disclosures, and a full export package.",
+    "image": "https://www.getnoteflowapp.com/og-image.png",
+    "offers": [
+      { "@type": "Offer", "name": "Individual", "price": "99", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Firm", "price": "499", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Firm+", "price": "750", "priceCurrency": "USD" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What types of financial statements does NoteFlow generate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NoteFlow generates all four primary financial statements: Income Statement, Balance Sheet, Statement of Cash Flows (indirect method), and Statement of Stockholders' Equity. It also auto-generates comprehensive notes disclosures, supplementary schedules, and a complete audit package with cover page and table of contents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What file formats can I import?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NoteFlow accepts CSV, TSV, and Excel (.xlsx, .xls) files. Our smart import wizard auto-detects your column layout and lets you map fields with a visual interface — no need to reformat your trial balance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my client data secure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Client data is encrypted with AES-256-GCM before it’s stored and travels over TLS. NoteFlow runs on Google Cloud (Firebase) infrastructure, sign-in is handled by Firebase Authentication with optional two-factor authentication, and access to your projects is limited to you and the firm members you invite. We never sell client data. See our Privacy Policy for details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use NoteFlow for compilations and reviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NoteFlow is designed for compilation, review, and preparation engagements. The auto-generated notes disclosures are structured to assist with GAAP compliance and can be customized for your specific engagement and reporting basis (U.S. GAAP, tax basis, or cash basis). Professional judgment is still required for all final output."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does NoteFlow support comparative (multi-period) statements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Import current and prior year trial balances together, and NoteFlow generates side-by-side comparative statements. The cash flow statement automatically computes working capital changes between periods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the free trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After 14 days, you'll be asked to select a subscription plan to continue. All your data and projects are preserved. You can export everything at any time, even if your subscription lapses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel anytime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. There are no long-term contracts. Cancel your subscription at any time from your account settings. You'll retain access through the end of your billing period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the AI rewrite feature work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI Rewrite is optional and only runs when you ask it to. The disclosure text you select is sent through NoteFlow’s servers to our AI provider, Anthropic, which returns a rewrite that can adjust tone, expand detail, or simplify language. You can undo any rewrite with one click, and you should review all AI output before use. No API key or setup is needed."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -42,11 +146,13 @@
       <a href="#how-it-works">How It Works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="https://getnoteflowapp.com" class="nav-mobile-only">Sign In</a>
+      <a href="https://getnoteflowapp.com" class="btn btn-primary nav-mobile-only">Start Free Trial</a>
     </div>
     <div class="nav-actions">
       <a href="https://getnoteflowapp.com" class="btn btn-ghost">Sign In</a>
       <a href="https://getnoteflowapp.com" class="btn btn-primary">Start Free Trial</a>
-      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -98,6 +204,10 @@
               <span>Subscription Revenue</span>
               <span class="preview-amt">$890,000</span>
             </div>
+            <div class="preview-line">
+              <span>Less: Returns &amp; Allowances</span>
+              <span class="preview-amt">($277,500)</span>
+            </div>
             <div class="preview-line total">
               <span>Net Revenue</span>
               <span class="preview-amt">$8,887,500</span>
@@ -130,10 +240,10 @@
       </div>
       <div class="trust-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        <span>SOC 2 Architecture</span>
+        <span>Hosted on Google Cloud</span>
       </div>
       <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
         <span>Cloud Sync</span>
       </div>
       <div class="trust-item">
@@ -199,7 +309,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         </div>
         <h3>AI-Powered Rewrites</h3>
-        <p>Use AI to refine notes disclosures, adjust tone for different engagement types, and ensure professional language throughout.</p>
+        <p>Optionally use AI to refine notes disclosures, adjust tone for different engagement types, and tighten language. Any rewrite can be undone with one click.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon green">
@@ -213,7 +323,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         </div>
         <h3>Enterprise Security</h3>
-        <p>AES-256-GCM encryption at rest, TLS in transit, Firebase authentication, and SOC 2 architecture. Your client data stays private.</p>
+        <p>Client data is encrypted with AES-256-GCM before it&rsquo;s stored and sent over TLS, on Google Cloud infrastructure, with optional two-factor sign-in.</p>
       </div>
     </div>
   </div>
@@ -303,7 +413,6 @@
           <li>Everything in Firm, plus:</li>
           <li>Dedicated account manager</li>
           <li>Custom data retention policies</li>
-          <li>SSO / SAML authentication</li>
           <li>SLA guarantee</li>
         </ul>
         <a href="https://getnoteflowapp.com" class="btn btn-outline btn-block">Start Free Trial</a>
@@ -330,11 +439,11 @@
       </details>
       <details class="faq-item">
         <summary>Is my client data secure?</summary>
-        <p>Absolutely. All data is encrypted with AES-256-GCM at rest and TLS in transit. We use Firebase Authentication for secure login, and your encryption keys are derived from your credentials so even we cannot read your data. We never sell or share client data.</p>
+        <p>Client data is encrypted with AES-256-GCM before it&rsquo;s stored and travels over TLS. NoteFlow runs on Google Cloud (Firebase) infrastructure, sign-in is handled by Firebase Authentication with optional two-factor authentication, and access to your projects is limited to you and the firm members you invite. We never sell client data. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
       </details>
       <details class="faq-item">
         <summary>Can I use NoteFlow for compilations and reviews?</summary>
-        <p>Yes. NoteFlow is designed for compilation, review, and preparation engagements. The auto-generated notes disclosures are structured to assist with GAAP compliance and can be customized for your specific engagement type (tax basis, cash basis, GAAP, IFRS). Professional judgment is still required for all final output.</p>
+        <p>Yes. NoteFlow is designed for compilation, review, and preparation engagements. The auto-generated notes disclosures are structured to assist with GAAP compliance and can be customized for your specific engagement and reporting basis (U.S. GAAP, tax basis, or cash basis). Professional judgment is still required for all final output.</p>
       </details>
       <details class="faq-item">
         <summary>Does NoteFlow support comparative (multi-period) statements?</summary>
@@ -350,7 +459,7 @@
       </details>
       <details class="faq-item">
         <summary>How does the AI rewrite feature work?</summary>
-        <p>NoteFlow integrates with AI to help you refine notes disclosures. You provide your own API key (stored locally, never sent to our servers), and the AI can adjust tone, expand detail, or simplify language while preserving technical accuracy.</p>
+        <p>AI Rewrite is optional and only runs when you ask it to. The disclosure text you select is sent through NoteFlow&rsquo;s servers to our AI provider, Anthropic, which returns a rewrite that can adjust tone, expand detail, or simplify language. You can undo any rewrite with one click, and you should review all AI output before use. No API key or setup is needed.</p>
       </details>
     </div>
   </div>
@@ -360,7 +469,7 @@
 <section class="cta-section">
   <div class="container">
     <h2>Ready to streamline your financial statement preparation?</h2>
-    <p>Join CPAs and firms saving hours on every engagement.</p>
+    <p>Spend your time reviewing statements, not formatting them.</p>
     <a href="https://getnoteflowapp.com" class="btn btn-primary btn-lg">Start Your Free Trial</a>
     <p class="cta-note">14-day free trial &middot; No credit card required</p>
   </div>
@@ -408,30 +517,29 @@
 </footer>
 
 <script>
+var navLinks = document.getElementById('nav-links');
+var menuBtn = document.getElementById('mobile-menu-btn');
+
+function setMenu(open) {
+  navLinks.classList.toggle('open', open);
+  menuBtn.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
 // Mobile menu toggle
-document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-  document.getElementById('nav-links').classList.toggle('open');
-  this.classList.toggle('open');
+menuBtn.addEventListener('click', function() {
+  setMenu(!navLinks.classList.contains('open'));
+});
+
+// Close the mobile menu after picking a link (smooth scrolling is handled in CSS)
+navLinks.addEventListener('click', function(e) {
+  if (e.target.closest('a')) setMenu(false);
 });
 
 // Navbar scroll effect
 window.addEventListener('scroll', function() {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
-});
-
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(function(a) {
-  a.addEventListener('click', function(e) {
-    e.preventDefault();
-    var target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      // Close mobile menu if open
-      document.getElementById('nav-links').classList.remove('open');
-      document.getElementById('mobile-menu-btn').classList.remove('open');
-    }
-  });
-});
+}, { passive: true });
 </script>
 
 </body>
