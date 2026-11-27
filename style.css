@@ -110,7 +110,7 @@ a { color: var(--primary-light); text-decoration: none; }
 .gradient-text { background: linear-gradient(135deg, var(--primary-light), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 .hero-sub { font-size: 1.1rem; line-height: 1.7; margin-bottom: 32px; max-width: 520px; color: var(--text); }
 .hero-ctas { display: flex; gap: 16px; margin-bottom: 16px; }
-.hero-note { font-size: 0.82rem; color: #64748b; }
+.hero-note { font-size: 0.82rem; color: var(--text); }
 
 /* ─── App Preview (Hero visual) ──────────────────────────────────── */
 
@@ -139,7 +139,7 @@ a { color: var(--primary-light); text-decoration: none; }
 .preview-statement { background: var(--white); border-radius: 8px; padding: 24px; color: #1e293b; }
 .preview-company { text-align: center; font-weight: 700; font-size: 1rem; margin-bottom: 2px; }
 .preview-stitle { text-align: center; color: #64748b; font-size: 0.85rem; margin-bottom: 2px; }
-.preview-period { text-align: center; color: #94a3b8; font-size: 0.75rem; margin-bottom: 16px; }
+.preview-period { text-align: center; color: #64748b; font-size: 0.75rem; margin-bottom: 16px; }
 .preview-line { display: flex; justify-content: space-between; padding: 6px 0; font-size: 0.8rem; border-bottom: 1px solid #f1f5f9; }
 .preview-line .preview-section { font-weight: 700; font-size: 0.7rem; letter-spacing: 0.05em; color: var(--primary); }
 .preview-line.total { font-weight: 700; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; }
@@ -252,7 +252,7 @@ a { color: var(--primary-light); text-decoration: none; }
 }
 .cta-section h2 { font-size: 2rem; margin-bottom: 12px; }
 .cta-section > .container > p { font-size: 1.05rem; margin-bottom: 32px; }
-.cta-note { font-size: 0.82rem; color: #64748b; margin-top: 16px; }
+.cta-note { font-size: 0.82rem; color: var(--text); margin-top: 16px; }
 
 /* ─── Footer ─────────────────────────────────────────────────────── */
 
@@ -262,7 +262,7 @@ a { color: var(--primary-light); text-decoration: none; }
 .footer-col h4 { font-size: 0.85rem; color: var(--heading); margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.05em; }
 .footer-col a { display: block; font-size: 0.88rem; color: var(--text); margin-bottom: 10px; transition: color 0.2s; }
 .footer-col a:hover { color: var(--white); }
-.footer-bottom { border-top: 1px solid var(--card-border); padding-top: 24px; text-align: center; font-size: 0.82rem; color: #475569; }
+.footer-bottom { border-top: 1px solid var(--card-border); padding-top: 24px; text-align: center; font-size: 0.82rem; color: var(--text); }
 
 /* ─── Responsive ─────────────────────────────────────────────────── */
 
@@ -306,3 +306,31 @@ a { color: var(--primary-light); text-decoration: none; }
   .section-header h2 { font-size: 1.6rem; }
   .preview-tabs span { padding: 8px 8px; font-size: 0.65rem; }
 }
+
+/* ===== Accessibility ===== */
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary-light); outline-offset: 3px; border-radius: 6px;
+}
+.btn:focus-visible { outline-offset: 2px; }
+.pricing-note { text-align: center; margin-top: 1.5rem; color: var(--text); font-size: 0.95rem; }
+.pricing-note a { color: var(--primary-light); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* ===== Legal pages & 404 ===== */
+.legal-actions { display: flex; align-items: center; gap: 8px; }
+@media (max-width: 480px) {
+  .legal-actions { gap: 4px; }
+  .legal-actions .btn { padding: 8px 12px; font-size: 0.82rem; }
+  .legal-actions .btn-ghost { padding: 8px 6px; }
+  .legal-actions .btn { white-space: nowrap; }
+  .hide-xs { display: none; }
+}
+.not-found { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 120px 24px 60px; }
+.not-found .code { font-size: 0.9rem; font-weight: 600; letter-spacing: 2px; color: var(--primary-light); margin-bottom: 12px; }
+.not-found h1 { color: var(--heading); font-size: 2.2rem; margin-bottom: 12px; }
+.not-found p { color: var(--text); margin-bottom: 28px; max-width: 460px; }
+.not-found .actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
